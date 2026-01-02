@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kleo Barber - Elegância & Estilo</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            scroll-behavior: smooth;
+        }
+        h1, h2, h3 {
+            font-family: 'Playfair Display', serif;
+        }
+        .gold-text {
+            color: #D4AF37;
+        }
+        .bg-gold {
+            background-color: #D4AF37;
+        }
+        .hero-section {
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1585747860715-2ba37e788b70?ixlib=rb-1.2.1&auto=format&fit=crop&w=1950&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .hover-gold:hover {
+            color: #D4AF37;
+            transition: 0.3s;
+        }
+    </style>
+</head>
+<body class="bg-[#121212] text-gray-200">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-[#0a0a0a]/90 border-b border-white/10 px-6 py-4 flex justify-between items-center">
+        <div class="text-2xl font-bold tracking-tighter">
+            <span class="gold-text">KLEO</span>BARBER
+        </div>
+        <div class="hidden md:flex space-x-8 font-medium">
+            <a href="#inicio" class="hover-gold">Início</a>
+            <a href="#servicos" class="hover-gold">Serviços</a>
+            <a href="#galeria" class="hover-gold">Galeria</a>
+            <a href="#agendamento" class="hover-gold">Agendar</a>
+        </div>
+        <button class="bg-gold text-black px-6 py-2 rounded-full font-bold hover:bg-yellow-600 transition" onclick="scrollToAgendar()">
+            Agendar Agora
+        </button>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="hero-section h-screen flex items-center justify-center text-center px-4">
+        <div class="max-w-3xl">
+            <h1 class="text-5xl md:text-7xl font-bold mb-6">Mais que um corte, uma <span class="gold-text">experiência</span>.</h1>
+            <p class="text-lg md:text-xl mb-8 text-gray-300">Transforme seu visual nas mãos dos melhores especialistas em estética masculina da cidade.</p>
+            <div class="flex flex-col md:flex-row gap-4 justify-center">
+                <a href="#servicos" class="border border-white/30 px-8 py-3 rounded-md hover:bg-white hover:text-black transition uppercase text-sm tracking-widest font-bold">Ver Serviços</a>
+                <a href="#agendamento" class="bg-gold text-black px-8 py-3 rounded-md hover:bg-yellow-600 transition uppercase text-sm tracking-widest font-bold">Agendar Horário</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats -->
+    <section class="py-12 bg-[#0a0a0a]">
+        <div class="container mx-auto px-6 grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+            <div>
+                <div class="text-3xl font-bold gold-text">15k+</div>
+                <div class="text-sm text-gray-500 uppercase tracking-widest">Cortes Feitos</div>
+            </div>
+            <div>
+                <div class="text-3xl font-bold gold-text">12</div>
+                <div class="text-sm text-gray-500 uppercase tracking-widest">Barbeiros</div>
+            </div>
+            <div>
+                <div class="text-3xl font-bold gold-text">100%</div>
+                <div class="text-sm text-gray-500 uppercase tracking-widest">Satisfação</div>
+            </div>
+            <div>
+                <div class="text-3xl font-bold gold-text">10</div>
+                <div class="text-sm text-gray-500 uppercase tracking-widest">Prêmios</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section id="servicos" class="py-24 bg-[#121212]">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold mb-4">Nossos Serviços</h2>
+                <div class="h-1 w-20 bg-gold mx-auto"></div>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div class="glass-card p-8 rounded-xl text-center hover:translate-y-[-10px] transition duration-300">
+                    <i class="fas fa-cut text-4xl gold-text mb-6"></i>
+                    <h3 class="text-2xl mb-4">Corte Clássico</h3>
+                    <p class="text-gray-400 mb-6">Tesoura ou máquina, cuidamos de cada detalhe para um acabamento perfeito.</p>
+                    <span class="text-xl font-bold">R$ 60,00</span>
+                </div>
+                <!-- Service 2 -->
+                <div class="glass-card p-8 rounded-xl text-center border-gold border hover:translate-y-[-10px] transition duration-300">
+                    <i class="fas fa-soap text-4xl gold-text mb-6"></i>
+                    <h3 class="text-2xl mb-4">Barba & Toalha Quente</h3>
+                    <p class="text-gray-400 mb-6">Tratamento completo com óleos essenciais e o relaxamento que você merece.</p>
+                    <span class="text-xl font-bold">R$ 45,00</span>
+                </div>
+                <!-- Service 3 -->
+                <div class="glass-card p-8 rounded-xl text-center hover:translate-y-[-10px] transition duration-300">
+                    <i class="fas fa-magic text-4xl gold-text mb-6"></i>
+                    <h3 class="text-2xl mb-4">Combo Premium</h3>
+                    <p class="text-gray-400 mb-6">Corte + Barba + Sobrancelha. O visual completo para o homem moderno.</p>
+                    <span class="text-xl font-bold">R$ 95,00</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Placeholder -->
+    <section id="galeria" class="py-24 bg-[#0a0a0a]">
+        <div class="container mx-auto px-6">
+            <h2 class="text-4xl font-bold mb-12 text-center">Inspiration</h2>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+                <div class="h-64 bg-gray-800 rounded-lg overflow-hidden group relative">
+                    <img src="https://images.unsplash.com/photo-1503951914875-452162b0f3f1?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Corte de Cabelo" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                </div>
+                <div class="h-64 bg-gray-800 rounded-lg overflow-hidden group relative">
+                    <img src="https://images.unsplash.com/photo-1621605815841-aa88c80b00d0?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Barbeiro trabalhando" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                </div>
+                <div class="h-64 bg-gray-800 rounded-lg overflow-hidden group relative">
+                    <img src="https://images.unsplash.com/photo-1512690118265-8d9732a755b5?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Cadeira de Barbeiro" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                </div>
+                <div class="h-64 bg-gray-800 rounded-lg overflow-hidden group relative">
+                    <img src="https://images.unsplash.com/photo-1599351432247-f032ff396642?ixlib=rb-1.2.1&auto=format&fit=crop&w=800&q=80" alt="Estilo" class="w-full h-full object-cover group-hover:scale-110 transition duration-500">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Appointment -->
+    <section id="agendamento" class="py-24">
+        <div class="container mx-auto px-6 flex flex-col md:flex-row gap-12">
+            <div class="md:w-1/2">
+                <h2 class="text-4xl font-bold mb-6">Reserve seu <span class="gold-text">Momento</span></h2>
+                <p class="text-gray-400 mb-8">Escolha o serviço, a data e o barbeiro de sua preferência. Enviaremos uma confirmação por WhatsApp em instantes.</p>
+                
+                <div class="space-y-4">
+                    <div class="flex items-center gap-4">
+                        <i class="fas fa-map-marker-alt gold-text"></i>
+                        <span>Rua das Navalhas, 123 - Centro</span>
+                    </div>
+                    <div class="flex items-center gap-4">
+                        <i class="fas fa-clock gold-text"></i>
+                        <span>Seg - Sáb: 09:00 - 20:00</span>
+                    </div>
+                    <div class="flex items-center gap-4">
+                        <i class="fas fa-phone gold-text"></i>
+                        <span>(51) 99999-8888</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="md:w-1/2 bg-[#0a0a0a] p-8 rounded-xl border border-white/5">
+                <form id="bookingForm" class="space-y-4">
+                    <div>
+                        <label class="block text-xs uppercase tracking-widest text-gray-500 mb-2">Nome Completo</label>
+                        <input type="text" class="w-full bg-[#1a1a1a] border border-white/10 rounded p-3 focus:border-gold outline-none text-white" required>
+                    </div>
+                    <div>
+                        <label class="block text-xs uppercase tracking-widest text-gray-500 mb-2">Serviço</label>
+                        <select class="w-full bg-[#1a1a1a] border border-white/10 rounded p-3 focus:border-gold outline-none text-white">
+                            <option>Corte Masculino</option>
+                            <option>Barba Completa</option>
+                            <option>Corte + Barba</option>
+                            <option>Pai e Filho</option>
+                        </select>
+                    </div>
+                    <div class="grid grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-xs uppercase tracking-widest text-gray-500 mb-2">Data</label>
+                            <input type="date" class="w-full bg-[#1a1a1a] border border-white/10 rounded p-3 focus:border-gold outline-none text-white" required>
+                        </div>
+                        <div>
+                            <label class="block text-xs uppercase tracking-widest text-gray-500 mb-2">Hora</label>
+                            <input type="time" class="w-full bg-[#1a1a1a] border border-white/10 rounded p-3 focus:border-gold outline-none text-white" required>
+                        </div>
+                    </div>
+                    <button type="submit" class="w-full bg-gold text-black font-bold py-4 rounded hover:bg-yellow-600 transition uppercase tracking-tighter">
+                        Confirmar Agendamento
+                    </button>
+                </form>
+                <div id="successMsg" class="hidden mt-4 p-4 bg-green-900/20 border border-green-500 text-green-500 rounded text-center">
+                    Agendamento enviado com sucesso! Aguarde contato.
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-[#0a0a0a] border-t border-white/10 py-12 text-center">
+        <div class="text-2xl font-bold mb-6">
+            <span class="gold-text">KLEO</span>BARBER
+        </div>
+        <div class="flex justify-center space-x-6 mb-8 text-xl">
+            <a href="#" class="hover-gold"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="hover-gold"><i class="fab fa-facebook"></i></a>
+            <a href="#" class="hover-gold"><i class="fab fa-whatsapp"></i></a>
+        </div>
+        <p class="text-gray-600 text-sm">&copy; 2026 Kleo. Desenvolvido por KLEO WEB DESIGNER</p>
+    </footer>
+
+    <script>
+        function scrollToAgendar() {
+            document.getElementById('agendamento').scrollIntoView();
+        }
+
+        document.getElementById('bookingForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            this.classList.add('hidden');
+            document.getElementById('successMsg').classList.remove('hidden');
+            
+            // Simulação de reset após 5 segundos
+            setTimeout(() => {
+                this.classList.remove('hidden');
+                document.getElementById('successMsg').classList.add('hidden');
+                this.reset();
+            }, 5000);
+        });
+    </script>
+</body>
+</html>
